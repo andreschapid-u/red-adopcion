@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '15 6 * * *'
   workflow_dispatch:
 
 # Permiso minimo por defecto. Cada job pide solo lo que necesita.
